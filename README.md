@@ -1,0 +1,1 @@
+Testing Azure static webapps
